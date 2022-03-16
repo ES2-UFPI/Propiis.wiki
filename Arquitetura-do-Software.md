@@ -11,9 +11,11 @@ O projeto será implementado em cima de uma arquitetura em camadas, sendo elas: 
 
 
 ## Camada de Dados
+Local responsável por armazenar todos os dados da aplicação. Armazenará os dados dos usuários, e das propriedades, além dos dados de autenticação.
+
 # Diagrama de implantação
 ![Frame_2](https://user-images.githubusercontent.com/57199643/158675352-e0a90ed7-905d-4fee-a3b2-50905992b151.jpg)
-Local responsável por armazenar todos os dados da aplicação. Armazenará os dados dos usuários, e das propriedades, além dos dados de autenticação.
+
 
 # Definição Tecnológica
 |                | Tecnologia |  Linguagem |
