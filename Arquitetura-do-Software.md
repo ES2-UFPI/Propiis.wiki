@@ -42,4 +42,4 @@ Podemos definir também outras tecnologias e serviços que iremos utilizar para 
 ## Padrões de projeto
 * **Facade**: com o padrão Facade podemos simplificar a utilização de um subsistema complexo apenas implementando uma classe que fornece uma interface única e mais razoável, porém se desejássemos acessar as funcionalidades de baixo nível do sistema isso seria perfeitamente possível.
 
-* **State**: um padrão que é utilizado em praticamente todos os componentes da camada de visualização é o padrão comportamental State, que serve para alterar o comportamento da interface conforme as mudanças iniciadas pelo usuário ou por outras camadas. Esse padrão é implementado nativamente pelo framework React.
+* **State**: padrão que permite que um objeto altere seu comportamento quando seu estado interno muda. Esse padrão é implementado nativamente pelo framework React.
