@@ -24,7 +24,7 @@ Local responsável por armazenar todos os dados da aplicação. Armazenará os d
 # Diagrama de implantação
 ![diagrama_de_implantacao](https://user-images.githubusercontent.com/57199643/158693942-02611c24-8729-4410-b4c3-2d912c6235e3.jpg)
 
-A aplicação web que funciona do lado do cliente é responsável por fazer requisições à API. A REST API recebe essas requisições do cliente, além de fazer requisições ao banco de dados, que recebe essas requisições e retorna os dados solicitados. A API processa o que foi retornado do banco e envia uma resposta para o cliente, porém esses dados antes são enviados a um server NEXT JS que é encarregado de montar a página Web fazendo uso deles e, só então, enviar a página ao cliente, onde esta será executada no browser.
+A aplicação web que funciona do lado do cliente é responsável por fazer requisições à API. A REST API recebe essas requisições do cliente, além de fazer requisições ao banco de dados, que as recebe e retorna os dados solicitados. A API processa o que foi retornado do banco e envia uma resposta para o cliente, porém esses dados antes são enviados a um server NEXT JS que é encarregado de montar a página Web fazendo uso deles e, só então, enviar a página ao cliente, onde esta será executada no browser.
 
 # Definição Tecnológica
 |                | Tecnologia |  Linguagem |
