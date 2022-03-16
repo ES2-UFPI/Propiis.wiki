@@ -1,5 +1,5 @@
 # Visão Geral
-
+O projeto será implementado em cima de uma arquitetura em camadas, sendo elas: Camada de Apresentação, Camada Lógica e Camada de Dados. Elas são organizadas de tal forma que a Camada de Apresentação (a que o usuário final interage com o aplicativo) interage com a Camada Lógica (onde as informações coletadas da Camada de Apresentação são processadas) e esta, por usa vez, se comunica com a Camada de Dados (onde as informações processadas pelo aplicativo são armazenadas e gerenciadas). Além disso, será utilizado o Next (uma estrutura da web de desenvolvimento front-end React), o Express (framework que fornece recursos mínimos para construção de servidores) e o MongoDB (banco de dados não relacional).
 
 # Detalhamento dos módulos
 ## Camada de Apresentação
@@ -13,6 +13,7 @@
 ## Camada de Dados
 # Diagrama de implantação
 ![Frame_2](https://user-images.githubusercontent.com/57199643/158675352-e0a90ed7-905d-4fee-a3b2-50905992b151.jpg)
+Local responsável por armazenar todos os dados da aplicação. Armazenará os dados dos usuários, e das propriedades, além dos dados de autenticação.
 
 # Definição Tecnológica
 |                | Tecnologia |  Linguagem |
