@@ -11,12 +11,12 @@ O módulo de Navegação é subdividido nas partes: Home Page, Filtragem e busca
 
 O módulo Conta é subdivido nas partes Perfil, Login e Cadastro. As três englobam um contexto geral de gerenciamento das informações de um usuário, em que poderemos visualizá-las (tela de perfil), acessá-las (login) e armazená-las (cadastro).
 
-O módulo Propriedades é subdivido em Cadastro de venda, Produto e Carrinho. O Cadastro de venda é responsável pelas visualizações do produto do ponto de vista do vendedor, enquanto que a parte de Produto é responsável pelas visualizações partindo do ponto de vista do comprador. A parte do Carrinho embarca as visualizações do carrinho de compras de um usuário, até a finalização da compra.
+O módulo Propriedades é subdivido em Cadastro e Aluguel. O Cadastro é onde as características de uma propriedade são definidas pelo host para ser disponibilizada para aluguel. Já Aluguel compreende o local da realização de todo o processo de reserva de um lugar, incluindo visualização de todas as características do mesmo, valores, informações sobre o host, avaliações de outros usuários e realização de pagamento.
 
 ## Camada Lógica
 ![logica_1](https://user-images.githubusercontent.com/57199643/158671632-e34b9e3e-b0d6-4238-abbb-636469a8a638.jpg)
 
-Os módulos da camada lógica desse projeto são: Usuários, Propriedades e Mensagens, esses módulos representam as principais classes do produto. Cada um deles vai se ater a lógica relacionada àquela classe correspondente. Fazem parte de uma estrutura lógica mais complexa que define suas operações, comunicação e visualização.
+Os módulos da camada lógica desse projeto são: Usuários, Propriedades e Mensagens. Eles representam as principais classes do produto. Cada um deles vai se ater à lógica relacionada àquela classe correspondente. Fazem parte de uma estrutura lógica mais complexa que define suas operações, comunicação e visualização.
 
 ## Camada de Dados
 Local responsável por armazenar todos os dados da aplicação. Armazenará os dados dos usuários, e das propriedades, além dos dados de autenticação.
@@ -24,7 +24,7 @@ Local responsável por armazenar todos os dados da aplicação. Armazenará os d
 # Diagrama de implantação
 ![diagrama_de_implantacao](https://user-images.githubusercontent.com/57199643/158693942-02611c24-8729-4410-b4c3-2d912c6235e3.jpg)
 
-A aplicação web que funciona do lado do cliente é responsável por fazer requisições a API, a REST API é responsável por receber essas requisições do cliente, além de fazer requisições ao banco de dados, o banco de dados recebe essas requisições, e retorna os dados solicitados, a API processa o que foi retornado do banco e envia uma resposta com os dados para o cliente, porém esses dados antes são enviados a um server NEXT JS que é responsável por montar a página web com os dados e só então enviar a página ao cliente, onde esta será executada no browser desse cliente.
+A aplicação web que funciona do lado do cliente é responsável por fazer requisições à API. A REST API recebe essas requisições do cliente, além de fazer requisições ao banco de dados, que recebe essas requisições e retorna os dados solicitados. A API processa o que foi retornado do banco e envia uma resposta para o cliente, porém esses dados antes são enviados a um server NEXT JS que é encarregado de montar a página Web fazendo uso deles e, só então, enviar a página ao cliente, onde esta será executada no browser.
 
 # Definição Tecnológica
 |                | Tecnologia |  Linguagem |
@@ -36,8 +36,8 @@ A aplicação web que funciona do lado do cliente é responsável por fazer requ
 Podemos definir também outras tecnologias e serviços que iremos utilizar para desenvolver e implantar:
 
 * Editor de código: Visual Studio Code;
-* Servidor para implantação da API: ;
-* Servidor para implantação do website: .
+* Servidor para implantação da API: Heroku;
+* Servidor para implantação do website: Netlify.
 
 ## Padrões de projeto
 * **Facade**: com o padrão Facade podemos simplificar a utilização de um subsistema complexo apenas implementando uma classe que fornece uma interface única e mais razoável, porém se desejássemos acessar as funcionalidades de baixo nível do sistema isso seria perfeitamente possível.
