@@ -5,6 +5,13 @@ O projeto será implementado em cima de uma arquitetura em camadas, sendo elas: 
 ## Camada de Apresentação
 ![Apresentcao-prin](https://user-images.githubusercontent.com/57199643/158671621-03ab63f8-078a-4da1-85e9-5db66e9a5596.jpg)
 
+A camada de Apresentação é divida em três partes: Navegação, Contas e Propriedades.
+
+O módulo de Navegação é subdividido nas partes: Home Page, Filtragem e busca, Map Page e Chat. Na Home Page, além de iniciar seu processo de filtragem de uma propriedade de interesse, poderá visualizar recomendações de locais feitas pelo próprio sistema. Filtragem e busca compreende todo o processo de definição de filtros que irão retornar os melhores resultados para o usuário. Map Page inclui um mapa que permite a visualização de propriedades através de suas localizações geográficas demarcadas. O Chat constitui uma página com o histórico de conversas abertas entre usuários comuns e hosts. 
+
+O módulo Conta é subdivido nas partes Transações e Perfil. A parte de Transações é responsável pelas visualizações centradas no histórico de transações do usuário enquanto que a parte de Perfil abarca a exibição de informações de conta do usuário e de suas configurações.
+
+O módulo Propriedades é subdivido em Cadastro de venda, Produto e Carrinho. O Cadastro de venda é responsável pelas visualizações do produto do ponto de vista do vendedor, enquanto que a parte de Produto é responsável pelas visualizações partindo do ponto de vista do comprador. A parte do Carrinho embarca as visualizações do carrinho de compras de um usuário, até a finalização da compra.
 
 ## Camada Lógica
 ![logica_1](https://user-images.githubusercontent.com/57199643/158671632-e34b9e3e-b0d6-4238-abbb-636469a8a638.jpg)
@@ -28,7 +35,7 @@ Podemos definir também outras tecnologias e serviços que iremos utilizar para 
 
 * Editor de código: Visual Studio Code;
 * Servidor para implantação da API: ;
-* Servidor para implantação da website: .
+* Servidor para implantação do website: .
 
 ## Padrões de projeto
 * **Facade**: com o padrão Facade podemos simplificar a utilização de um subsistema complexo apenas implementando uma classe que fornece uma interface única e mais razoável, porém se desejássemos acessar as funcionalidades de baixo nível do sistema isso seria perfeitamente possível.
