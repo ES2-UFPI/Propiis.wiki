@@ -1,4 +1,4 @@
 Welcome to the Propiis wiki!
 
-![logo](https://user-images.githubusercontent.com/57199643/158684373-107cd428-7e44-4ab1-8a0c-1537da0aed4e.png)
+![logo_branca](https://user-images.githubusercontent.com/57199643/158684806-fe6ecccb-b65d-4d65-bc05-6a9397e6e51b.png)
 
