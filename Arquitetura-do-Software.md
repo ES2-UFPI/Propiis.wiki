@@ -9,25 +9,27 @@ A camada de Apresentação é divida em três partes: Navegação, Contas e Prop
 
 O módulo de Navegação é subdividido nas partes: Home Page, Filtragem e busca, Map Page e Chat. Na Home Page, além de iniciar seu processo de filtragem de uma propriedade de interesse, poderá visualizar recomendações de locais feitas pelo próprio sistema. Filtragem e busca compreende todo o processo de definição de filtros que irão retornar os melhores resultados para o usuário. Map Page inclui um mapa que permite a visualização de propriedades através de suas localizações geográficas demarcadas. O Chat constitui uma página com o histórico de conversas abertas entre usuários comuns e hosts. 
 
-O módulo Conta é subdivido nas partes Transações e Perfil. A parte de Transações é responsável pelas visualizações centradas no histórico de transações do usuário enquanto que a parte de Perfil abarca a exibição de informações de conta do usuário e de suas configurações.
+O módulo Conta é subdivido nas partes Perfil, Login e Cadastro. As três englobam um contexto geral de gerenciamento das informações de um usuário, em que poderemos visualizá-las (tela de perfil), acessá-las (login) e armazená-las (cadastro).
 
 O módulo Propriedades é subdivido em Cadastro de venda, Produto e Carrinho. O Cadastro de venda é responsável pelas visualizações do produto do ponto de vista do vendedor, enquanto que a parte de Produto é responsável pelas visualizações partindo do ponto de vista do comprador. A parte do Carrinho embarca as visualizações do carrinho de compras de um usuário, até a finalização da compra.
 
 ## Camada Lógica
 ![logica_1](https://user-images.githubusercontent.com/57199643/158671632-e34b9e3e-b0d6-4238-abbb-636469a8a638.jpg)
 
+Os módulos da camada lógica desse projeto são: Usuários, Propriedades e Mensagens, esses módulos representam as principais classes do produto. Cada um deles vai se ater a lógica relacionada àquela classe correspondente. Fazem parte de uma estrutura lógica mais complexa que define suas operações, comunicação e visualização.
 
 ## Camada de Dados
 Local responsável por armazenar todos os dados da aplicação. Armazenará os dados dos usuários, e das propriedades, além dos dados de autenticação.
 
 # Diagrama de implantação
-![Frame_2](https://user-images.githubusercontent.com/57199643/158675352-e0a90ed7-905d-4fee-a3b2-50905992b151.jpg)
+![diagrama_de_implantacao](https://user-images.githubusercontent.com/57199643/158693942-02611c24-8729-4410-b4c3-2d912c6235e3.jpg)
 
+A aplicação web que funciona do lado do cliente é responsável por fazer requisições a API, a REST API é responsável por receber essas requisições do cliente, além de fazer requisições ao banco de dados, o banco de dados recebe essas requisições, e retorna os dados solicitados, a API processa o que foi retornado do banco e envia uma resposta com os dados para o cliente, porém esses dados antes são enviados a um server NEXT JS que é responsável por montar a página web com os dados e só então enviar a página ao cliente, onde esta será executada no browser desse cliente.
 
 # Definição Tecnológica
 |                | Tecnologia |  Linguagem |
 |  ------------  | ---------- |  --------- |
-|     Cliente    |    React   | JavaScript |
+|     Cliente    |   NEXT JS  | JavaScript |
 |       API      |   Express  | JavaScript |
 | Banco de Dados |   MongoDB  |    NoSQL   |
 
