@@ -21,6 +21,11 @@ Os módulos da camada lógica desse projeto são: Usuários, Propriedades e Mens
 ## Camada de Dados
 Local responsável por armazenar todos os dados da aplicação. Armazenará os dados dos usuários, e das propriedades, além dos dados de autenticação.
 
+## Padrões de projeto
+* **Facade**: com o padrão Facade podemos simplificar a utilização de um subsistema complexo apenas implementando uma classe que fornece uma interface única e mais razoável, porém se desejássemos acessar as funcionalidades de baixo nível do sistema isso seria perfeitamente possível.
+
+* **State**: padrão que permite que um objeto altere seu comportamento quando seu estado interno muda. Esse padrão é implementado nativamente pelo framework React.
+
 # Diagrama de implantação
 ![diagrama_de_implantacao](https://user-images.githubusercontent.com/57199643/158693942-02611c24-8729-4410-b4c3-2d912c6235e3.jpg)
 
@@ -38,8 +43,3 @@ Podemos definir também outras tecnologias e serviços que iremos utilizar para 
 * Editor de código: Visual Studio Code;
 * Servidor para implantação da API: Heroku;
 * Servidor para implantação do website: Netlify.
-
-## Padrões de projeto
-* **Facade**: com o padrão Facade podemos simplificar a utilização de um subsistema complexo apenas implementando uma classe que fornece uma interface única e mais razoável, porém se desejássemos acessar as funcionalidades de baixo nível do sistema isso seria perfeitamente possível.
-
-* **State**: padrão que permite que um objeto altere seu comportamento quando seu estado interno muda. Esse padrão é implementado nativamente pelo framework React.
