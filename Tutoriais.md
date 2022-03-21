@@ -54,9 +54,8 @@ npx create-next-app@latest
 yarn create next-app
 ```
 
-Descrição projeto no VSCode
-
-[Imagem do projeto no VSCode]
+Estrutura do projeto criada com tudo necessário para iniciar o desenvolvimento da aplicação:  
+![Captura de tela 2022-03-21 181424](https://user-images.githubusercontent.com/57199643/159365204-1a17041c-08be-4abe-acd7-9ee321408f8e.jpg)
 
 Páginas são associadas com uma rota baseada nos nomes dos seus arquivos. Por exemplo, pages/about.js é mapeado para /about. Para criar a página inicial de sua aplicação, crie/edite o arquivo index.js na pasta pages com o seguinte conteúdo:
 ``` javascript
