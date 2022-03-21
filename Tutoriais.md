@@ -119,7 +119,7 @@ export default Home
 O Axios é uma biblioteca de client HTTP que permite a você fazer solicitações para determinado endpoint (No caso, uma API)
 ## Vídeo
 [Vídeo explicativo](https://youtu.be/dH9gAei_zg4), por Isaac Ramos
-## Instalação:
+## Instalação
 Usando o npm:
 
 ```bash
@@ -149,7 +149,7 @@ Usando o unpkg CDN:
 ```html
 <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
 ```
-## Exemplo de código:
+## Exemplo de código
 ```html
 <!DOCTYPE html>
 <html lang="en">
