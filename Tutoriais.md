@@ -8,7 +8,7 @@
   - [Vantagens](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#vantagens)
   - [Descrição](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#descri%C3%A7%C3%A3o)
 * [Axios: uma boa forma de HTTP Request](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#axios)
-  - [Vídeo](https://youtu.be/dH9gAei_zg4)
+  - [Vídeo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#axios)
   - [Exemplo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#exemplo-de-c%C3%B3digo)
 
 # Preparando o ambiente de desenvolvimento
@@ -116,6 +116,7 @@ export default Home
 ```
 # Axios:
 O Axios é uma biblioteca de client HTTP que permite a você fazer solicitações para determinado endpoint (No caso, uma API)
+* [Vídeo](https://youtu.be/dH9gAei_zg4), feito por Isaac Ramos
 ## Instalação:
 Usando o npm:
 
