@@ -6,6 +6,9 @@
 * [Next: suas vantagens e como iniciar um projeto](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#next-suas-vantagens-e-como-iniciar-um-projeto)
   - [Vídeo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#v%C3%ADdeo)
   - [Descrição](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#descri%C3%A7%C3%A3o)
+* [Axios: uma boa forma de HTTP Request](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais/_edit#instala%C3%A7%C3%A3o)
+  - [Vídeo]()
+  - [Exemplo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#exemplo-de-c%C3%B3digo)
 
 # Preparando o ambiente de desenvolvimento
 Para preparar o ambiente, precisaremos de algumas ferramentas instaladas no computador, são elas:
@@ -104,6 +107,8 @@ function Home() {
 
 export default Home
 ```
+# Axios:
+O Axios é uma biblioteca de client HTTP que permite a você fazer solicitações para determinado endpoint (No caso, uma API)
 ## Instalação:
 Usando o npm:
 
