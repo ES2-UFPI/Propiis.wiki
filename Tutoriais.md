@@ -46,8 +46,55 @@ Para preparar o ambiente, precisaremos de algumas ferramentas instaladas no comp
 ##  Vídeo
 * [Vídeo explicativo, por Kauan Vaz](https://youtu.be/BL65lQgpLns)
 ##  Descrição
+Recomenda-se criar uma nova aplicação Next.js usando `create-next-app [nome-do-projeto]`, que configura tudo automaticamente para você. Para criar um projeto, execute:
+```
+npx create-next-app@latest
+# or
+yarn create next-app
+```
+Descrição projeto no VSCode
 
+[Imagem do projeto no VSCode]
 
-Mapas
-Express
-MongoDB
+Páginas são associadas com uma rota baseada nos nomes dos seus arquivos. Por exemplo, pages/about.js é mapeado para /about. Você pode até mesmo adicionar parâmetros de rotas dinâmicas junto do nome do arquivo. Para criar a página inicial de sua aplicação, crie o arquivo index.js na pasta pages com o seguinte conteúdo:
+``` javascript
+export default function HomePage() {
+  return( 
+         <div>Welcome to Next.js!</div>
+  )
+}
+```
+Transações do lado do cliente entre rotas podem sem ativadas através do componente Link exportado com next/link.
+
+Por exemplo, considere um diretório de páginas com os seguintes arquivos:  
+pages/index.js  
+pages/about.js  
+pages/blog/[slug].js
+
+Podemos ter um link para cada uma dessas páginas da seguinte forma:
+``` javascript
+function Home() {
+  return (
+    <ul>
+      <li>
+        <Link href="/">
+          <a>Home</a>
+        </Link>
+      </li>
+      <li>
+        <Link href="/about">
+          <a>About Us</a>
+        </Link>
+      </li>
+      <li>
+        <Link href="/blog/hello-world">
+          <a>Blog Post</a>
+        </Link>
+      </li>
+    </ul>
+  )
+}
+
+export default Home
+```
+
