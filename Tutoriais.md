@@ -3,7 +3,7 @@
   - [Windows](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#windows)
   - [Linux](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#linux)
   - [Mac](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#mac)
-* [Como iniciar um projeto usando Next e suas vantagens](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#como-iniciar-um-projeto-usando-next-e-suas-vantagens)
+* [Next: suas vantagens e como iniciar um projeto](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#next-suas-vantagens-e-como-iniciar-um-projeto)
   - [Vídeo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#v%C3%ADdeo)
   - [Descrição](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#descri%C3%A7%C3%A3o)
 
@@ -42,7 +42,7 @@ Para preparar o ambiente, precisaremos de algumas ferramentas instaladas no comp
 * [Visual Studio Code](https://code.visualstudio.com/download)
   - Entre no link e baixe a versão de Mac.
 
-# Como iniciar um projeto usando Next e suas vantagens
+# Next: suas vantagens e como iniciar um projeto
 ##  Vídeo
 * [Vídeo explicativo, por Kauan Vaz](https://youtu.be/BL65lQgpLns)
 ##  Descrição
