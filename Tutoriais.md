@@ -8,7 +8,7 @@
   - [Vantagens](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#vantagens)
   - [Descrição](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#descri%C3%A7%C3%A3o)
 * [Axios: uma boa forma de HTTP Request](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#axios)
-  - [Vídeo]()
+  - [Vídeo](https://youtu.be/dH9gAei_zg4), feito por Isaac Ramos.
   - [Exemplo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#exemplo-de-c%C3%B3digo)
 
 # Preparando o ambiente de desenvolvimento
