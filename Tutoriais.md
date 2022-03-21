@@ -5,6 +5,7 @@
   - [Mac](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#mac)
 * [Next: suas vantagens e como iniciar um projeto](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#next-suas-vantagens-e-como-iniciar-um-projeto)
   - [Vídeo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#v%C3%ADdeo)
+  - [Vantagens](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#vantagens)
   - [Descrição](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#descri%C3%A7%C3%A3o)
 * [Axios: uma boa forma de HTTP Request](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#axios)
   - [Vídeo]()
@@ -46,9 +47,15 @@ Para preparar o ambiente, precisaremos de algumas ferramentas instaladas no comp
   - Entre no link e baixe a versão de Mac.
 
 # Next: suas vantagens e como iniciar um projeto
-* [Vídeo explicativo](https://youtu.be/BL65lQgpLns), por Kauan Vaz
+## Vídeo
+[Vídeo explicativo](https://youtu.be/BL65lQgpLns), por Kauan Vaz
 ## Vantagens
-Descrição das vantagens
+No que diz respeito à arquitetura client-side (CSR), uma vez que carregamos o conteúdo temos que esperar o pacote que contém todo o JavaScript carregar antes de determinar o que mostrar na página. Isso torna o tempo de carregamento mais alto o que acaba virando problema para pessoas com dispositivos móveis antigos e conexões fracas.
+
+Quando as pessoas perceberam que colocar muito código JavaScript no lado do cliente era um problema, pensaram em uma alternativa para renderizar esse código no lado do servidor. Assim surgiu o NextJS, um framework criado em cima do ReactJS que usa a renderização do lado do servidor ou Server Side Rendering, popularmente conhecido como SSR.
+
+Além disso, NextJS é bem focado em experiência de quem desenvolve então, no que diz respeito a estilo, ele dá suporte para css, Saas e algumas das bibliotecas de CSS in JS mais famosas como o Tailwind CSS e Styled Components, dentre inúmeras outras vantagens.
+
 ## Configuração
 Recomenda-se criar uma nova aplicação Next.js usando `create-next-app [nome-do-projeto]`, que configura tudo automaticamente para você. Para criar um projeto, execute:
 ```
