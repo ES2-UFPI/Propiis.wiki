@@ -46,17 +46,21 @@ Para preparar o ambiente, precisaremos de algumas ferramentas instaladas no comp
 ##  Vídeo
 * [Vídeo explicativo, por Kauan Vaz](https://youtu.be/BL65lQgpLns)
 ##  Descrição
+### Vantagens
+Descrição das vantagens
+### Configuração
 Recomenda-se criar uma nova aplicação Next.js usando `create-next-app [nome-do-projeto]`, que configura tudo automaticamente para você. Para criar um projeto, execute:
 ```
 npx create-next-app@latest
 # or
 yarn create next-app
 ```
+
 Descrição projeto no VSCode
 
 [Imagem do projeto no VSCode]
 
-Páginas são associadas com uma rota baseada nos nomes dos seus arquivos. Por exemplo, pages/about.js é mapeado para /about. Você pode até mesmo adicionar parâmetros de rotas dinâmicas junto do nome do arquivo. Para criar a página inicial de sua aplicação, crie o arquivo index.js na pasta pages com o seguinte conteúdo:
+Páginas são associadas com uma rota baseada nos nomes dos seus arquivos. Por exemplo, pages/about.js é mapeado para /about. Para criar a página inicial de sua aplicação, crie/edite o arquivo index.js na pasta pages com o seguinte conteúdo:
 ``` javascript
 export default function HomePage() {
   return( 
@@ -64,7 +68,13 @@ export default function HomePage() {
   )
 }
 ```
-Transações do lado do cliente entre rotas podem sem ativadas através do componente Link exportado com next/link.
+
+Com tudo pronto:
+* Execute `npm run dev` ou `yarn dev` para iniciar o servidor de desenvolvimento em http://localhost:3000.
+* Visite http://localhost:3000 para ver sua aplicação.
+* Edite pages/index.js e veja o resultado atualizado no seu navegador.
+
+Além disso, transações do lado do cliente entre rotas podem sem ativadas através do componente Link exportado com next/link.
 
 Por exemplo, considere um diretório de páginas com os seguintes arquivos:  
 pages/index.js  
