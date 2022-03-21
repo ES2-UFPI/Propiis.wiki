@@ -9,7 +9,8 @@
   - [Descrição](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#descri%C3%A7%C3%A3o)
 * [Axios: uma boa forma de HTTP Request](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#axios)
   - [Vídeo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#axios)
-  - [Exemplo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#exemplo-de-c%C3%B3digo)
+  - [Instalação](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#instala%C3%A7%C3%A3o)
+  - [Exemplo de código](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#exemplo-de-c%C3%B3digo)
 
 # Preparando o ambiente de desenvolvimento
 Para preparar o ambiente, precisaremos de algumas ferramentas instaladas no computador, são elas:
@@ -48,7 +49,7 @@ Para preparar o ambiente, precisaremos de algumas ferramentas instaladas no comp
 
 # Next: suas vantagens e como iniciar um projeto
 ## Vídeo
-[Vídeo explicativo](https://youtu.be/BL65lQgpLns), por Kauan Vaz
+[Vídeo](https://youtu.be/BL65lQgpLns), por Kauan Vaz
 ## Vantagens
 No que diz respeito à arquitetura client-side (CSR), uma vez que carregamos o conteúdo temos que esperar o pacote que contém todo o JavaScript carregar antes de determinar o que mostrar na página. Isso torna o tempo de carregamento mais alto o que acaba virando problema para pessoas com dispositivos móveis antigos e conexões fracas.
 
@@ -116,7 +117,8 @@ export default Home
 ```
 # Axios:
 O Axios é uma biblioteca de client HTTP que permite a você fazer solicitações para determinado endpoint (No caso, uma API)
-* [Vídeo](https://youtu.be/dH9gAei_zg4), feito por Isaac Ramos
+## Vídeo
+[Vídeo](https://youtu.be/dH9gAei_zg4), por Isaac Ramos
 ## Instalação:
 Usando o npm:
 
