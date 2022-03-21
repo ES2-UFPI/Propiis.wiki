@@ -43,12 +43,10 @@ Para preparar o ambiente, precisaremos de algumas ferramentas instaladas no comp
   - Entre no link e baixe a versão de Mac.
 
 # Next: suas vantagens e como iniciar um projeto
-##  Vídeo
-* [Vídeo explicativo, por Kauan Vaz](https://youtu.be/BL65lQgpLns)
-##  Descrição
-### Vantagens
+* [Vídeo explicativo](https://youtu.be/BL65lQgpLns), por Kauan Vaz
+## Vantagens
 Descrição das vantagens
-### Configuração
+## Configuração
 Recomenda-se criar uma nova aplicação Next.js usando `create-next-app [nome-do-projeto]`, que configura tudo automaticamente para você. Para criar um projeto, execute:
 ```
 npx create-next-app@latest
