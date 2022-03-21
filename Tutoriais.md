@@ -105,4 +105,87 @@ function Home() {
 
 export default Home
 ```
+## Instalação:
+Usando o npm:
 
+```bash
+$ npm install axios
+```
+
+Usando o bower:
+
+```bash
+$ bower install axios
+```
+
+Usando o yarn:
+
+```bash
+$ yarn add axios
+```
+
+Usando o jsDelivr CDN:
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+```
+
+Usando o unpkg CDN:
+
+```html
+<script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+```
+## Exemplo de código:
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script> <!-- Garantir o Axios direto no código -->
+</head>
+
+<body>
+    <button onclick="executar_get()">Executar GET</button>
+    <button onclick="executar_post()">Executar POST</button>
+    <div id="dados"></div>
+
+    <script>
+        function executar_get() {
+            // Make a request for a user with a given ID
+            axios.get('https://reqres.in/api/users?page=1')       // Implementação de solicitação GET                          
+                .then(function (response) {           // Estado de recebimento dos dados                                      
+                    console.log(response);
+                })
+                .catch(function (error) {
+                                                // Estado de Erro ao receber os dados
+                    console.log(error);
+                })
+                .then(function () {
+                                                // Estado de Término da Solicitação
+                    console.log('terminado')
+                });
+        }
+
+        function executar_post() {              // Implementação de solicitação POST    
+            axios.post('/user', {
+                firstName: 'Fred',          //  Dados para seres enviados para a API 
+                lastName: 'Flintstone'
+            })
+                .then(function (response) {     // Estado de Sucesso da Solicitação
+                    console.log('Postado');
+                })
+                .catch(function (error) {       // Estado de Erro da Solicitação
+                    console.log(error);
+                });
+        }
+
+    </script>
+
+</body>
+
+</html>
+```
