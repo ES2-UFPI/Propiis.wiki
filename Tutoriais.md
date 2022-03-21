@@ -193,3 +193,4 @@ Usando o unpkg CDN:
 
 </html>
 ```
+* Salve as alterações e abra pelo navegador. Assim que carregar, aperte F12 para Inspecionar a página e assim abrir a aba CONSOLE. Após isso, aperte o botão Executar GET e assim no console aparecerá os devidos dados apresentados na [https://reqres.in/api/users?page=1](https://reqres.in/api/users?page=1). Não obstante, pressione o botão Executar POST para receber um erro. Este erro implica na não existencia de uma URL apresentada, fazendo com que a solicitação entre no estado Erro.
