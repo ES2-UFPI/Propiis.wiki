@@ -6,7 +6,7 @@
 * [Next: suas vantagens e como iniciar um projeto](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#next-suas-vantagens-e-como-iniciar-um-projeto)
   - [Vídeo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#v%C3%ADdeo)
   - [Descrição](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#descri%C3%A7%C3%A3o)
-* [Axios: uma boa forma de HTTP Request](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais/_edit#instala%C3%A7%C3%A3o)
+* [Axios: uma boa forma de HTTP Request](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#axios)
   - [Vídeo]()
   - [Exemplo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#exemplo-de-c%C3%B3digo)
 
