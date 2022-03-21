@@ -49,7 +49,7 @@ Para preparar o ambiente, precisaremos de algumas ferramentas instaladas no comp
 
 # Next: suas vantagens e como iniciar um projeto
 ## Vídeo
-[Vídeo](https://youtu.be/BL65lQgpLns), por Kauan Vaz
+[Vídeo explicativo](https://youtu.be/BL65lQgpLns), por Kauan Vaz
 ## Vantagens
 No que diz respeito à arquitetura client-side (CSR), uma vez que carregamos o conteúdo temos que esperar o pacote que contém todo o JavaScript carregar antes de determinar o que mostrar na página. Isso torna o tempo de carregamento mais alto o que acaba virando problema para pessoas com dispositivos móveis antigos e conexões fracas.
 
@@ -118,7 +118,7 @@ export default Home
 # Axios: uma boa forma de HTTP Request
 O Axios é uma biblioteca de client HTTP que permite a você fazer solicitações para determinado endpoint (No caso, uma API)
 ## Vídeo
-[Vídeo](https://youtu.be/dH9gAei_zg4), por Isaac Ramos
+[Vídeo explicativo](https://youtu.be/dH9gAei_zg4), por Isaac Ramos
 ## Instalação:
 Usando o npm:
 
