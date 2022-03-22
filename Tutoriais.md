@@ -11,7 +11,7 @@
   - [Vídeo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#v%C3%ADdeo-1)
   - [Instalação](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#instala%C3%A7%C3%A3o)
   - [Exemplo de código](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#exemplo-de-c%C3%B3digo)
-* [API](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#api)
+* [API REST](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#api)
 
 # Preparando o ambiente de desenvolvimento
 Para preparar o ambiente, precisaremos de algumas ferramentas instaladas no computador, são elas:
