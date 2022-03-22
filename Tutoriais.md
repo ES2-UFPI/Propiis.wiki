@@ -11,7 +11,7 @@
   - [Vídeo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#v%C3%ADdeo-1)
   - [Instalação](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#instala%C3%A7%C3%A3o)
   - [Exemplo de código](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#exemplo-de-c%C3%B3digo)
-* [API REST](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#api)
+* [API REST com NODEjs](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#API REST com NODEjs)
 
 # Preparando o ambiente de desenvolvimento
 Para preparar o ambiente, precisaremos de algumas ferramentas instaladas no computador, são elas:
@@ -205,6 +205,8 @@ Usando o unpkg CDN:
 </html>
 ```
 * Salve as alterações e abra pelo navegador. Assim que carregar, aperte F12 para Inspecionar a página e assim abrir a aba CONSOLE. Após isso, aperte o botão Executar GET e assim no console aparecerá os devidos dados apresentados na [https://reqres.in/api/users?page=1](https://reqres.in/api/users?page=1). Não obstante, pressione o botão Executar POST para receber um erro. Este erro implica na não existencia de uma URL apresentada, fazendo com que a solicitação entre no estado Erro.
+
+#API REST com NODEjs
 
 # MongoDB
 
