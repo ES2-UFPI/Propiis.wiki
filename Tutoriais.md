@@ -206,4 +206,44 @@ Usando o unpkg CDN:
 ```
 * Salve as alterações e abra pelo navegador. Assim que carregar, aperte F12 para Inspecionar a página e assim abrir a aba CONSOLE. Após isso, aperte o botão Executar GET e assim no console aparecerá os devidos dados apresentados na [https://reqres.in/api/users?page=1](https://reqres.in/api/users?page=1). Não obstante, pressione o botão Executar POST para receber um erro. Este erro implica na não existencia de uma URL apresentada, fazendo com que a solicitação entre no estado Erro.
 
-# API
+# MongoDB
+
+[Vídeo explicativo](https://drive.google.com/file/d/14O7yMPwJ5h5UU08omIJy6PYhOwsnQdrE/view?usp=sharing), por Samuel Silvestre
+
+## O que é?
+  É um Bancos de Dados orientado a Documentos. Esses documentos utilizam o conceito de dados e documentos autocontidos e auto descritivos. Além disso contém todas as informações importantes em um único documento, é livre de esquemas, possue identificadores únicos universais (UUID), possibilita a consulta de documentos através de métodos avançados de agrupamento e filtragem (MapReduce) e também permite redundância e inconsistência.
+  É NoSQL, ou seja, não é necessário SQL.
+## Vantagens
+* Custo baixo
+* Performance
+* Fácil manutenção
+* Cache de memória para pesquisar dados armazenados
+* Fornece grande flexibilidade para os campos nos documentos
+* Não requer nenhuma adição ou injeção de SQL
+
+## Download
+Faça o download do **MongoDB Community Server** clicando
+[aqui](https://www.mongodb.com/try/download/community)
+
+## Criando um documento
+Vá até a pasta **bin** e abra o mongod.exe:
+```bash
+"C:\Program Files\MongoDB\Server\5.0\bin\mongod.exe"
+```
+Execute o shell do mongoDB: 
+```bash
+"C:\Program Files\MongoDB\Server\5.0\bin\mongo.exe"
+```
+Use um banco de dados(Se não tiver criado ele cria):
+```bash
+use teste
+```
+Para criar um documento e armazená-lo em uma nova coleção chamada "colors":
+```bash
+db.colors.save({name:"red",value:"FF0000"});
+```
+Para verificar se o documento foi armazenado no banco de dados:
+```bash
+db.colors.save({name:"red",value:"FF0000"});
+```
+
