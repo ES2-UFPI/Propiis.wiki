@@ -11,7 +11,8 @@
   - [Vídeo](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#v%C3%ADdeo-1)
   - [Instalação](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#instala%C3%A7%C3%A3o)
   - [Exemplo de código](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#exemplo-de-c%C3%B3digo)
-* [API REST com NODEjs](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#API REST com NODEjs)
+* [API REST com NODE.js](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#api-rest-com-nodejs)
+
 
 # Preparando o ambiente de desenvolvimento
 Para preparar o ambiente, precisaremos de algumas ferramentas instaladas no computador, são elas:
@@ -180,6 +181,9 @@ Usando o unpkg CDN:
                     console.log(error);
                 })
                 .then(function () {
+                firstName: 'Fred',          //  Dados para seres enviados para a API 
+                lastName: 'Flintstone'
+            })
                                                 // Estado de Término da Solicitação
                     console.log('terminado')
                 });
@@ -206,8 +210,99 @@ Usando o unpkg CDN:
 ```
 * Salve as alterações e abra pelo navegador. Assim que carregar, aperte F12 para Inspecionar a página e assim abrir a aba CONSOLE. Após isso, aperte o botão Executar GET e assim no console aparecerá os devidos dados apresentados na [https://reqres.in/api/users?page=1](https://reqres.in/api/users?page=1). Não obstante, pressione o botão Executar POST para receber um erro. Este erro implica na não existencia de uma URL apresentada, fazendo com que a solicitação entre no estado Erro.
 
-#API REST com NODEjs
+# API REST com NODE.js
 
+[Vídeo explicativo](https://drive.google.com/drive/folders/1etcVpn-9mSQlVzmtXT9GYDZa4bw9UqUl?usp=sharing), por Tiago Rocha 
+
+## API
+ Significa interface de programação de aplicações.
+É onde vai ficar a parte lógica do nosso sistema, responsável pelo controle de requisições da nossa aplicação, as logicas de autenticação, e de manipulação dos nossos dados.
+
+## REST - (Representational State Transfer)
+ Significa Transferência Representacional de Estado, e é um modelo de arquitetura que fornece diretrizes para que sistemas distribuídos se comuniquem diretamente usando os princípios e protocolos existentes da Web.
+
+## Express
+ Express é um Framework para o desenvolvimento de aplicações JavaScript com o Node.js, ou também APIs.
+Tornou-se um dos Frameworks mais populares da internet.
+
+## Vantagens
+* Alta escalabilidade 
+* Flexibilidade
+* Baixo custo
+
+
+## Exemplo de código
+``` javascript
+const { response } = require('express');
+const express = require('express');
+const app = express();
+const port = 3333;
+
+app.use(express.json());
+
+const produtos = [
+                {
+                    nome: 'banana',
+                    preco: '5,00'
+                },
+                {
+                    nome: 'maca',
+                    preco: '5,50'
+                },
+                {
+                    nome: 'uva',
+                    preco: '4,20'
+                },
+            ];
+
+//Rota padrão
+app.get('/', (req, res) => {
+    res.send('<h1>Iae galera!</h1>');
+});
+
+//Requisição get na rota de produtos, listando todos os produtos
+app.get('/produtos', (req, res) => {
+    res.json(produtos);
+});
+
+//Adicionando um produto a partir do método Post
+app.post('/produtos', (req, res) => {
+    var recebido = req.body;
+    res.json(recebido);
+    produtos.push(recebido);
+});
+
+//Requisição get na rota de produtos, listando UM produto
+app.get('/produtos/:index', (req, res) => {
+    const { index } = req.params;
+    res.json(produtos[index]);
+});
+
+//Alterando um dado a partir da rota de produtos, exibindo o resultado
+app.put('/produtos/:index', (req, res) => {
+    const { index } = req.params;
+    const { preco } = req.body; 
+
+    produtos[index].preco = preco;
+    res.json(produtos);
+});
+
+//Deletando um dado a partir da rota de produtos, exibindo o resultado
+app.delete('/produtos/:index', (req, res) => {
+    const { index } = req.params;
+
+    produtos.splice(index, 1);
+    res.json(produtos);
+});
+
+//Resposta no terminal quando A execução funciona
+app.listen(port, () => {
+    console.log('100% - API rodando');
+    console.log(`Acesse em http://localhost:${port}`); 
+});
+
+
+```
 # MongoDB
 
 [Vídeo explicativo](https://drive.google.com/file/d/14O7yMPwJ5h5UU08omIJy6PYhOwsnQdrE/view?usp=sharing), por Samuel Silvestre
