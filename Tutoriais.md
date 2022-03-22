@@ -12,6 +12,12 @@
   - [Instalação](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#instala%C3%A7%C3%A3o)
   - [Exemplo de código](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#exemplo-de-c%C3%B3digo)
 * [API REST com NODE.js](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#api-rest-com-nodejs)
+  - [API](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#api)
+  - [REST](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#rest---representational-state-transfer)
+  - [Express](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#express)
+  - [Vantagens](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#vantagens-1)
+  - [Exemplo de código](https://github.com/ES2-UFPI/Propiis/wiki/Tutoriais#exemplo-de-código-1)
+
 
 
 # Preparando o ambiente de desenvolvimento
