@@ -18,7 +18,7 @@ Descrição        | Valor
 -----------------|------
 Data de início   | 24/03/2022
 Data de término  | 05/04/2022
-Total de pontos  |  8
+Total de pontos  |  12
 Duração          |  12 dias
 Líder            |  [Tiago Rocha](https://github.com/TiagoTR)
 
@@ -37,6 +37,8 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 1 - Criação e organização do ambiente de produção     |   Criação e organização do ambiente de produção do Back-End  |  [#2](https://github.com/ES2-UFPI/Propiis/issues/2)  | 3 |   [Kauan Vaz](https://github.com/kauanvaz)  |  ...  |     
 2 - Listar propriedades  |   Criar a primeira versão estática da tela home do projeto  |  [#4](https://github.com/ES2-UFPI/Propiis/issues/4)  | 3 |   [Isaac Ramos](https://github.com/IsaacRamos1)  | ... |
 2 - Listar propriedades |  Criar a função listar as propriedades de interesse  |    [#3](https://github.com/ES2-UFPI/Propiis/issues/3)    | 1 |   [Samuel Silvestre](https://github.com/SamuelSilvestre2000)  | ... |
+7 - Simular orçamento |  Simular o valor final da reserva de acordo com os filtros aplicados  | ... | 1 | [Kauan Vaz](https://github.com/kauanvaz) | ... |
+8 - Mostrar mapa |  Mostrar a localização geográfica das propriedades em um mapa  |   ...   | 3 | [Tiago Rocha](https://github.com/TiagoTR) | ... |
 ... | ... | ... | ... | ... | ...
 
 ## Avaliação do desempenho
