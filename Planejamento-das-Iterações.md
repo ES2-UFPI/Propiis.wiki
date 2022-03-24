@@ -32,11 +32,12 @@ Desenvolvedor e avaliador | [Samuel Silvestre](https://github.com/SamuelSilvestr
 
 ## História planejada do Sprint
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
--------------|-----------|--------|--------|-------------|-----------
- PB1 - Listar propriedades |  Criar a função listar as propriedades de interesse  |    [#3](https://github.com/ES2-UFPI/Propiis/issues/3)    |   2  |   [Samuel Silvestre](https://github.com/SamuelSilvestre2000)  |    ...    |     
- PB13 - Projeto Front-End   |   Criação e organização do ambiente de produção do front |  [#1](https://github.com/ES2-UFPI/Propiis/issues/1)  |   5   |   [Tiago Rocha](https://github.com/TiagoTR)  |   ...  |     
-PB14 - Projeto Back-End     |   Criação e organização do ambiente de produção do Back-End  |  [#2](https://github.com/ES2-UFPI/Propiis/issues/2)  |    5    |   [Kauan Vaz](https://github.com/kauanvaz)  |   ...  |     
-PB15 - Criar a tela home do projeto     |   Criar a primeira versão estática da tela home do projeto  |  [#4](https://github.com/ES2-UFPI/Propiis/issues/4)  |    5    |   [Isaac Ramos](https://github.com/IsaacRamos1)  |   ...  |
+-------------|-----------|--------|--------|-------------|-----------     
+1 - Criação e organização do ambiente de produção   |   Criação e organização do ambiente de produção do front |  [#1](https://github.com/ES2-UFPI/Propiis/issues/1)  |   5   |   [Tiago Rocha](https://github.com/TiagoTR)  |  ...  |     
+1 - Criação e organização do ambiente de produção     |   Criação e organização do ambiente de produção do Back-End  |  [#2](https://github.com/ES2-UFPI/Propiis/issues/2)  |    5    |   [Kauan Vaz](https://github.com/kauanvaz)  |  ...  |     
+2 - Listar propriedades  |   Criar a primeira versão estática da tela home do projeto  |  [#4](https://github.com/ES2-UFPI/Propiis/issues/4)  |    5    |   [Isaac Ramos](https://github.com/IsaacRamos1)  | ... |
+2 - Listar propriedades |  Criar a função listar as propriedades de interesse  |    [#3](https://github.com/ES2-UFPI/Propiis/issues/3)    |   2  |   [Samuel Silvestre](https://github.com/SamuelSilvestre2000)  | ... |
+... | ... | ... | ... | ... | ...
 
 ## Avaliação do desempenho
 Membro | Desempenho | Avaliação
