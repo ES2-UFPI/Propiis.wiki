@@ -17,8 +17,8 @@ Descrição        | Valor
 Data de início   | 24/03/2022
 Data de término  | 05/04/2022
 Total de pontos  |  ...
-Duração          |  ...
-Líder            |  ...
+Duração          |  12 dias
+Líder            |  [Tiago Rocha](https://github.com/TiagoTR)
 
 ## Papéis
 Papel                     | Nome
