@@ -18,7 +18,7 @@ Descrição        | Valor
 -----------------|------
 Data de início   | 24/03/2022
 Data de término  | 05/04/2022
-Total de pontos  |  17
+Total de pontos  |  8
 Duração          |  12 dias
 Líder            |  [Tiago Rocha](https://github.com/TiagoTR)
 
@@ -33,10 +33,10 @@ Desenvolvedor e avaliador | [Samuel Silvestre](https://github.com/SamuelSilvestr
 ## História planejada do Sprint
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -------------|-----------|--------|--------|-------------|-----------     
-1 - Criação e organização do ambiente de produção   |   Criação e organização do ambiente de produção do front |  [#1](https://github.com/ES2-UFPI/Propiis/issues/1)  |   5   |   [Tiago Rocha](https://github.com/TiagoTR)  |  ...  |     
-1 - Criação e organização do ambiente de produção     |   Criação e organização do ambiente de produção do Back-End  |  [#2](https://github.com/ES2-UFPI/Propiis/issues/2)  |    5    |   [Kauan Vaz](https://github.com/kauanvaz)  |  ...  |     
-2 - Listar propriedades  |   Criar a primeira versão estática da tela home do projeto  |  [#4](https://github.com/ES2-UFPI/Propiis/issues/4)  |    5    |   [Isaac Ramos](https://github.com/IsaacRamos1)  | ... |
-2 - Listar propriedades |  Criar a função listar as propriedades de interesse  |    [#3](https://github.com/ES2-UFPI/Propiis/issues/3)    |   2  |   [Samuel Silvestre](https://github.com/SamuelSilvestre2000)  | ... |
+1 - Criação e organização do ambiente de produção   |   Criação e organização do ambiente de produção do front |  [#1](https://github.com/ES2-UFPI/Propiis/issues/1)  |   1   |   [Tiago Rocha](https://github.com/TiagoTR)  |  ....  |     
+1 - Criação e organização do ambiente de produção     |   Criação e organização do ambiente de produção do Back-End  |  [#2](https://github.com/ES2-UFPI/Propiis/issues/2)  | 3 |   [Kauan Vaz](https://github.com/kauanvaz)  |  ...  |     
+2 - Listar propriedades  |   Criar a primeira versão estática da tela home do projeto  |  [#4](https://github.com/ES2-UFPI/Propiis/issues/4)  | 3 |   [Isaac Ramos](https://github.com/IsaacRamos1)  | ... |
+2 - Listar propriedades |  Criar a função listar as propriedades de interesse  |    [#3](https://github.com/ES2-UFPI/Propiis/issues/3)    | 1 |   [Samuel Silvestre](https://github.com/SamuelSilvestre2000)  | ... |
 ... | ... | ... | ... | ... | ...
 
 ## Avaliação do desempenho
