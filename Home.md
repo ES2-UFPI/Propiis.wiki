@@ -10,3 +10,6 @@ Propiis é uma aplicação que visa estabelecer a conexão, de maneira facilitad
 * [Tiago Rocha](https://github.com/TiagoTR)
 * [Isaac Ramos](https://github.com/IsaacRamos1)
 * [Samuel Silvestre](https://github.com/SamuelSilvestre2000)
+
+# Back-end
+[Link do repositório](https://github.com/kauanvaz/propiis_backend)
