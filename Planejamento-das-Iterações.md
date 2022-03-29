@@ -7,7 +7,7 @@
 Data | Versão | Descrição | Ator  
 -----|--------|-----------|-----  
  24/03 |  0.1   |    Sprint 1: Planejamento    |  [Tiago Rocha](https://github.com/TiagoTR)  
- 29/03 |  ...   |    ...    |  ...  
+ 29/03 |  0.2   |    Sprint 1: Correção do Planejamento    |  [Tiago Rocha](https://github.com/TiagoTR)   
  31/03 |  ...   |    ...    |  ...
  05/04 |  ...   |    ...    |  ...  
  
@@ -18,7 +18,7 @@ Descrição        | Valor
 -----------------|------
 Data de início   | 24/03/2022
 Data de término  | 05/04/2022
-Total de pontos  |  12
+Total de pontos  |  23
 Duração          |  12 dias
 Líder            |  [Tiago Rocha](https://github.com/TiagoTR)
 
