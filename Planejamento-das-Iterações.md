@@ -41,7 +41,7 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 8 - Mostrar mapa |  Mostrar a localização geográfica das propriedades em um mapa  | [#11](https://github.com/ES2-UFPI/Propiis/issues/11) | 3 | [Tiago Rocha](https://github.com/TiagoTR) | ✔ |
 2 - Listar propriedades |  Buscar e listar propriedades na Home, consumindo a API  | [#5](https://github.com/ES2-UFPI/Propiis/issues/5) | 3 | [Tiago Rocha](https://github.com/TiagoTR) | ... |
 4 - Cadastrar usuários |  Criar a funcionalidade de cadastrar usuário no back  | [#7](https://github.com/ES2-UFPI/Propiis/issues/7) | 5 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) | ... |
-4 - Cadastrar usuários |  Criar a funcionalidade de cadastrar usuário no back  | [#14](https://github.com/ES2-UFPI/Propiis/issues/14) | 3 | [Isaac Ramos](https://github.com/IsaacRamos1) | ... |
+4 - Cadastrar usuários |  Criará a versão estática da página de perfil   | [#14](https://github.com/ES2-UFPI/Propiis/issues/14) | 3 | [Isaac Ramos](https://github.com/IsaacRamos1) | ✔ |
 ... | ... | ... | ... | ... | ...
 
 ## Avaliação do desempenho
