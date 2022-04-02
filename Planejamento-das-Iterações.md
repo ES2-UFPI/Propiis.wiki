@@ -8,7 +8,7 @@ Data | Versão | Descrição | Ator
 -----|--------|-----------|-----  
  24/03 |  0.1   |    Sprint 1: Planejamento    |  [Tiago Rocha](https://github.com/TiagoTR)  
  29/03 |  0.2   |    Sprint 1: Correção do Planejamento    |  [Tiago Rocha](https://github.com/TiagoTR)   
- 31/03 |  0.3   |    Sprint 1: Planejamento final das últimas atividades    |  [Tiago Rocha](https://github.com/TiagoTR)
+ 31/03 |  0.3   |    Sprint 1: Organização das últimas atividades    |  [Tiago Rocha](https://github.com/TiagoTR)
  05/04 |  ...   |    ...    |  ...  
  
 
@@ -40,7 +40,7 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 7 - Simular orçamento |  Simular o valor final da reserva de acordo com os filtros aplicados  | [#9](https://github.com/ES2-UFPI/Propiis/issues/9) | 1 | [Kauan Vaz](https://github.com/kauanvaz) | ... |
 8 - Mostrar mapa |  Mostrar a localização geográfica das propriedades em um mapa  | [#11](https://github.com/ES2-UFPI/Propiis/issues/11) | 3 | [Tiago Rocha](https://github.com/TiagoTR) | ✔ |
 2 - Listar propriedades |  Buscar e listar propriedades na Home, consumindo a API  | [#5](https://github.com/ES2-UFPI/Propiis/issues/5) | 3 | [Tiago Rocha](https://github.com/TiagoTR) | ✔ |
-4 - Cadastrar usuários |  Criar a funcionalidade de cadastrar usuário no back  | [#7](https://github.com/ES2-UFPI/Propiis/issues/7) | 5 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) | ... |
+4 - Cadastrar usuários |  Criar a funcionalidade de cadastrar usuário no back  | [#7](https://github.com/ES2-UFPI/Propiis/issues/7) | 5 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) | ✔ |
 4 - Cadastrar usuários |  Criará a versão estática da página de perfil   | [#14](https://github.com/ES2-UFPI/Propiis/issues/14) | 3 | [Isaac Ramos](https://github.com/IsaacRamos1) | ✔ |
 ... | ... | ... | ... | ... | ...
 
