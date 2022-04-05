@@ -60,9 +60,9 @@ Samuel |      1     |    1
 
 ### Implementado
 * Criação e organização do ambiente de produção;
-• Listar propriedades;
-• Mostrar mapa;
-• Cadastro de usuários na API
+* Listar propriedades;
+* Mostrar mapa;
+* Cadastro de usuários na API.
 
 ## Sprint Retrospective
 ### Problemas
