@@ -9,7 +9,7 @@ Data | Versão | Descrição | Ator
  24/03 |  0.1   |    Sprint 1: Planejamento    |  [Tiago Rocha](https://github.com/TiagoTR)  
  29/03 |  0.2   |    Sprint 1: Correção do Planejamento    |  [Tiago Rocha](https://github.com/TiagoTR)   
  31/03 |  0.3   |    Sprint 1: Organização das últimas atividades    |  [Tiago Rocha](https://github.com/TiagoTR)
- 05/04 |  ...   |    ...    |  ...  
+ 05/04 |  0.4   |    Sprint 1: Review de todas as atividades    |  [Tiago Rocha](https://github.com/TiagoTR)
  
 
 # 1ª Iteração
