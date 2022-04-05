@@ -47,9 +47,9 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 ## Avaliação do desempenho
 Membro | Desempenho | Avaliação
 -------|------------|-----------
-  ...  |     ...    |    ...
-  ...  |     ...    |    ...
-  ...  |     ...    |    ...
+Kauan  |      1     |    1
+Isaac  |      1     |    1
+Samuel |      1     |    1
 
 ## Sprint Review
 ### Planejado
