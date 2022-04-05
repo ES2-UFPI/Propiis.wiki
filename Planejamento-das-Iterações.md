@@ -52,17 +52,28 @@ Isaac  |      1     |    1
 Samuel |      1     |    1
 
 ## Sprint Review
-### Planejado
-* ...
+### Planejado 
+* Criação e organização do ambiente de produção;
+* Listar propriedades;
+* Simular orçamento;
+* Mostrar mapa.
+
 ### Implementado
-* ...
+* Criação e organização do ambiente de produção;
+• Listar propriedades;
+• Mostrar mapa;
+• Cadastro de usuários na API
 
 ## Sprint Retrospective
 ### Problemas
-* ...
+* Falta de melhor organização para planejamento da Sprint;
+* Pouco conhecimento de algumas tecnologias;
+* Algumas atividades foram subestimadas.
+
 
 ### Ações
-* ...
+* Melhor definição das atividades a serem realizadas considerando o período da Sprint;
+* Melhor definição da dificuldade e, portanto, de tempo, das atividades a serem realizadas considerando o conhecimento da pessoa designada a realizá-la.
 
 # 2ª Iteração
 ## Informações do Sprint
