@@ -83,7 +83,7 @@ Descrição        | Valor
 Data de início   |  14/04/2022
 Data de término  |  03/05/2022
 Total de pontos  |  34
-Duração          |  20 dias
+Duração          |  15 dias
 Líder            |  [Kauan Vaz](https://github.com/kauanvaz)
 
 ## Papéis
@@ -97,18 +97,18 @@ Desenvolvedor e avaliador | [Samuel Silvestre](https://github.com/SamuelSilvestr
 ## História planejada do Sprint
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -------------|-----------|--------|--------|-------------|-----------
-7 - Simular orçamento |  Simular o valor final da reserva de acordo com os filtros aplicados  | [#9](https://github.com/ES2-UFPI/Propiis/issues/9) | 1 | [Tiago Rocha](https://github.com/TiagoTR) | ... |
+7 - Simular orçamento |  Simular o valor final da reserva de acordo com os filtros aplicados  | [#9](https://github.com/ES2-UFPI/Propiis/issues/9) | 1 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) | ... |
 6 - Reservar propriedade | Criar design das telas de informação, solicitação de propostas (usuário e host) e pagamento.  | [#10](https://github.com/ES2-UFPI/Propiis/issues/10) | 3 | [Tiago Rocha](https://github.com/TiagoTR) | ... |
 6 - Reservar propriedade | Criar tela de mais informações - front | [#21](https://github.com/ES2-UFPI/Propiis/issues/21) | 5 | [Isaac Ramos](https://github.com/IsaacRamos1) | ... |
 6 - Reservar propriedade | Recuperar propriedades por id - back | [#22](https://github.com/ES2-UFPI/Propiis/issues/22) | 2 | [Kauan Vaz](https://github.com/kauanvaz) | ... |
-6 - Reservar propriedade | Mostrar localização exata da propriedade no mapa na tela de informações - front | [#23](https://github.com/ES2-UFPI/Propiis/issues/23) | 2 | ... | ... |
+6 - Reservar propriedade | Mostrar localização exata da propriedade no mapa na tela de informações - front | [#23](https://github.com/ES2-UFPI/Propiis/issues/23) | 2 | [Tiago Rocha](https://github.com/TiagoTR) | ... |
 6 - Reservar propriedade | Criar lógica de solicitar interesse (usuário interessado) - front | [#24](https://github.com/ES2-UFPI/Propiis/issues/24) | 5 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) | ... |
-6 - Reservar propriedade | Criar lógica de solicitar interesse (usuário interessado) - back | [#25](https://github.com/ES2-UFPI/Propiis/issues/25) | 1 | ... | ... |
+6 - Reservar propriedade | Criar lógica de solicitar interesse (usuário interessado) - back | [#25](https://github.com/ES2-UFPI/Propiis/issues/25) | 1 | [Kauan Vaz](https://github.com/kauanvaz) | ... |
 6 - Reservar propriedade | Criar lógica de aceitar a proposta de reserva (host) - front | [#26](https://github.com/ES2-UFPI/Propiis/issues/26) | 5 | ... | ... | ...
-6 - Reservar propriedade | Criar lógica de aceitar a proposta de reserva (host) - back | [#27](https://github.com/ES2-UFPI/Propiis/issues/27) | 1 | ... | ... | ...
+6 - Reservar propriedade | Criar lógica de aceitar a proposta de reserva (host) - back | [#27](https://github.com/ES2-UFPI/Propiis/issues/27) | 1 | [Kauan Vaz](https://github.com/kauanvaz) | ... |
 6 - Reservar propriedade | Criar tela de solicitação de propostas (usuário e host) - front | [#28](https://github.com/ES2-UFPI/Propiis/issues/28) | 3 | ... | ... |
 12 - Realizar pagamento | Realizar pagamento - front | [#29](https://github.com/ES2-UFPI/Propiis/issues/29) | 1 | ... | ... |
-12 - Realizar pagamento | Realizar pagamento - back | [#30](https://github.com/ES2-UFPI/Propiis/issues/30) | 5 | ... | ... |
+12 - Realizar pagamento | Realizar pagamento - back | [#30](https://github.com/ES2-UFPI/Propiis/issues/30) | 5 | [Kauan Vaz](https://github.com/kauanvaz) | ... |
 ... | ... | ... | ... | ... | ...
 
 
