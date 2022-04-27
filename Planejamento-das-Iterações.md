@@ -81,7 +81,7 @@ Tiago  | 1 | Participou ativamente do desenvolvimento.
 Descrição        | Valor
 -----------------|------
 Data de início   |  14/04/2022
-Data de término  |  03/05/2022
+Data de término  |  28/04/2022
 Total de pontos  |  34
 Duração          |  15 dias
 Líder            |  [Kauan Vaz](https://github.com/kauanvaz)
