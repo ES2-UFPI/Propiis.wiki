@@ -118,21 +118,26 @@ Membro | Desempenho | Avaliação
 -------|------------|-----------
 Kauan  | 1.1 | Participou ativamente do desenvolvimento.
 Isaac  | 1.1 | Participou ativamente do desenvolvimento.
-Samuel | 0.5 | Não participou do desenvolvimento ou mesmo das reuniões.
+Samuel | 0.5 | Não participou do desenvolvimento nem mesmo das reuniões.
 Tiago  | 1.3 | Participou ativamente do desenvolvimento.
 
 ## Sprint Review
 ### Planejado
-* ...
+* Simular orçamento
+* Reservar propriedade
+* Realizar pagamento
+
 ### Implementado
-* ...
+* Simular orçamento
+* Reservar propriedade
+* Realizar pagamento
 
 ## Sprint Retrospective
 ### Problemas
-* ...
+* Diminuição na quantidade de pessoas ativas no desenvolvimento.
 
 ### Ações
-* ...
+* Remanejar as próximas atividades para apenas 3 alunos, caso necessário.
 
 
 # 3ª Iteração
