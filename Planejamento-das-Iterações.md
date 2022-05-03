@@ -134,10 +134,10 @@ Tiago  | 1.3 | Participou ativamente do desenvolvimento.
 
 ## Sprint Retrospective
 ### Problemas
-* Diminuição na quantidade de pessoas ativas no desenvolvimento.
+* 
 
 ### Ações
-* Remanejar as próximas atividades para apenas 3 alunos, caso necessário.
+* 
 
 
 # 3ª Iteração
