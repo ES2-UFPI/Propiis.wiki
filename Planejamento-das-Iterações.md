@@ -165,13 +165,13 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 9 - Avaliar Cliente |  Criar telas de feedback dados pelo host - front  | [#57](https://github.com/ES2-UFPI/Propiis/issues/57) | 3 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) |  |
 10 - Gerar Relatórios |  Criar design tela de relatório (host)  | [#55](https://github.com/ES2-UFPI/Propiis/issues/55) | 1 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) |  |
 5 - Avaliar Propriedade |  Criar design do popup de feedback do cliente  | [#53](https://github.com/ES2-UFPI/Propiis/issues/53) | 1 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) |  |
-5 - Avaliar Propriedade |  Criar rota POST para feedback do cliente  | [#51](https://github.com/ES2-UFPI/Propiis/issues/51) | 2 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) |  |
+5 - Avaliar Propriedade |  Criar rota POST para feedback do cliente - back  | [#51](https://github.com/ES2-UFPI/Propiis/issues/51) | 2 | [Kauan Vaz](https://github.com/kauanvaz) |  |
 9 - Avaliar Cliente |  Tela para Avaliar Cliente (host) - front  | [#52](https://github.com/ES2-UFPI/Propiis/issues/52) | 2 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) |  |
 5 - Avaliar Propriedade |  Tela para Avaliar Propriedade (cliente) - front  | [#50](https://github.com/ES2-UFPI/Propiis/issues/50) | 1 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) |  |
-5 - Avaliar Propriedade |  Criar rota GET para avaliação do cliente pelo host  | [#49](https://github.com/ES2-UFPI/Propiis/issues/49) | 1 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) |  |
+5 - Avaliar Propriedade |  Criar rota GET para avaliação do cliente pelo host - back  | [#49](https://github.com/ES2-UFPI/Propiis/issues/49) | 1 | [Kauan Vaz](https://github.com/kauanvaz) |  |
 9 - Avaliar Cliente |  Aceite automático baseado em Score  | [#48](https://github.com/ES2-UFPI/Propiis/issues/48) | 3 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) |  |
-5 - Avaliar Propriedade |  Criar rota POST para avaliação de propriedade pelo cliente  | [#47](https://github.com/ES2-UFPI/Propiis/issues/47) | 1 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) |  |
-5 - Avaliar Propriedade |  Criar rota GET para avaliação de propriedade pelo cliente  | [#46](https://github.com/ES2-UFPI/Propiis/issues/46) | 1 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000) |  |
+5 - Avaliar Propriedade |  Criar rota POST para avaliação de propriedade pelo cliente - back  | [#47](https://github.com/ES2-UFPI/Propiis/issues/47) | 1 | [Kauan Vaz](https://github.com/kauanvaz) |  |
+5 - Avaliar Propriedade |  Criar rota GET para avaliação de propriedade pelo cliente - back | [#46](https://github.com/ES2-UFPI/Propiis/issues/46) | 1 | [Kauan Vaz](https://github.com/kauanvaz) |  |
  ... |  ...  |    ...    |   ...  |   ...  |     ...     |     ...
 
 ## Avaliação do desempenho
