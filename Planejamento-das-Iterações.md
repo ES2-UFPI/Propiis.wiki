@@ -161,11 +161,10 @@ Desenvolvedor e avaliador | [Samuel Silvestre](https://github.com/SamuelSilvestr
 ## História planejada do Sprint
 Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 -------------|-----------|--------|--------|-------------|-----------
-5 - Avaliar Propriedade |  Feedback do cliente - front  | [#54](https://github.com/ES2-UFPI/Propiis/issues/54) | 1 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000), [Tiago Rocha](https://github.com/TiagoTR) |  |
 5 - Avaliar Propriedade |  Criar design do popup de feedback do cliente  | [#53](https://github.com/ES2-UFPI/Propiis/issues/53) | 1 | [Tiago Rocha](https://github.com/TiagoTR) |  |
 5 - Avaliar Propriedade |  Criar rota POST para feedback do cliente - back  | [#51](https://github.com/ES2-UFPI/Propiis/issues/51) | 2 | [Kauan Vaz](https://github.com/kauanvaz) |  |
-5 - Avaliar Propriedade |  Tela para Avaliar Propriedade (cliente) - front  | [#50](https://github.com/ES2-UFPI/Propiis/issues/50) | 1 | [Isaac Ramos](https://github.com/IsaacRamos1) |  |
-5 - Avaliar Propriedade |  Criar rota GET para avaliação do cliente pelo host - back  | [#49](https://github.com/ES2-UFPI/Propiis/issues/49) | 1 | [Kauan Vaz](https://github.com/kauanvaz) |  |
+5 - Avaliar Propriedade |  Tela para Avaliar Propriedade (cliente) - front  | [#50](https://github.com/ES2-UFPI/Propiis/issues/50) | 1 | [Isaac Ramos](https://github.com/IsaacRamos1), [Tiago Rocha](https://github.com/TiagoTR) |  |
+5 - Avaliar Cliente |  Criar rota GET para avaliação do cliente pelo host - back  | [#49](https://github.com/ES2-UFPI/Propiis/issues/49) | 1 | [Kauan Vaz](https://github.com/kauanvaz) |  |
 5 - Avaliar Propriedade |  Criar rota POST para avaliação de propriedade pelo cliente - back  | [#47](https://github.com/ES2-UFPI/Propiis/issues/47) | 1 | [Kauan Vaz](https://github.com/kauanvaz) |  |
 5 - Avaliar Propriedade |  Criar rota GET para avaliação de propriedade pelo cliente - back | [#46](https://github.com/ES2-UFPI/Propiis/issues/46) | 1 | [Kauan Vaz](https://github.com/kauanvaz) |  |
 14 - Avaliar Cliente |  Criar telas de feedback dados pelo host - front  | [#57](https://github.com/ES2-UFPI/Propiis/issues/57) | 3 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000), [Tiago Rocha](https://github.com/TiagoTR) |  |
