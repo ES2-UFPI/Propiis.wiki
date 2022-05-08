@@ -169,7 +169,7 @@ Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
 5 - Avaliar Propriedade |  Criar rota GET para avaliação de propriedade pelo cliente - back | [#46](https://github.com/ES2-UFPI/Propiis/issues/46) | 1 | [Kauan Vaz](https://github.com/kauanvaz) |  |
 14 - Avaliar Cliente |  Criar telas de feedback dados pelo host - front  | [#57](https://github.com/ES2-UFPI/Propiis/issues/57) | 3 | [Samuel Silvestre](https://github.com/SamuelSilvestre2000), [Tiago Rocha](https://github.com/TiagoTR) |  |
 14 - Avaliar Cliente |  Aceite automático baseado em Score  | [#48](https://github.com/ES2-UFPI/Propiis/issues/48) | 3 | [Isaac Ramos](https://github.com/IsaacRamos1)  |  |
-10 - Gerar Relatórios |  Criar design tela de relatório (host)  | [#55](https://github.com/ES2-UFPI/Propiis/issues/55) | 1 | [Tiago Rocha](https://github.com/TiagoTR) |  |
+10 - Gerar Relatórios |  Criar design tela de relatório (host)  | [#55](https://github.com/ES2-UFPI/Propiis/issues/55) | 1 | [Tiago Rocha](https://github.com/TiagoTR) | ✔ |
  ... |  ...  |    ...    |   ...  |   ...  |     ...     |     ...
 
 ## Avaliação do desempenho
