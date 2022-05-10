@@ -181,7 +181,10 @@ Membro | Desempenho | Avaliação
 
 ## Sprint Review
 ### Planejado
-* ...
+* Rotas de Avaliações.
+* Adição do sistema de Score.
+* Deploy da aplicação.
+
 ### Implementado
 * ...
 
