@@ -193,7 +193,8 @@ Tiago  | 1.3 | Participou ativamente do desenvolvimento.
 
 ## Sprint Retrospective
 ### Problemas
-* Falta de organização do tempo.
+* O grupo não conseguiu realizar o Deploy.
+* O grupo não realizou testes.
 
 ### Ações
-* O grupo, de antemão, deve se organizar mais.
+* O grupo, de antemão, deve se organizar melhor.
