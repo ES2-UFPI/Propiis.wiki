@@ -146,7 +146,7 @@ Descrição        | Valor
 -----------------|------
 Data de início   |  05/05/2022
 Data de término  |  12/05/2022
-Total de pontos  |  17
+Total de pontos  |  14
 Duração          |  7 dias
 Líder            |  [Isaac Ramos](https://github.com/IsaacRamos1) 
 
